@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RTX 5060 Lineup | LOKOS</title>
+  <meta name="description" content="LOKOS RTX 5060 라인업 - STANDARD, VORTEX OC, APEX OC">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="LOKOS 홈">
+        <strong>LOKOS</strong>
+        <small>Beyond Technology</small>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="index.html#compare">Compare</a></li>
+          <li><a href="index.html#support">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-text hide-m" type="button" aria-label="언어 선택">🌐 KO</button>
+        <a href="#" class="btn btn-text">Sign in</a>
+        <a href="#" class="btn btn-primary">Sign up</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 페이지 제목 -->
+    <section class="page-head">
+      <p class="eyebrow">Lineup</p>
+      <h1 class="section-title">RTX 5060 Lineup</h1>
+      <p class="section-desc">사용 환경에 맞는 모델을 선택하세요. 세 모델 모두 같은 GPU를 사용하며, 쿨링과 크기에서 차이가 있습니다.</p>
+    </section>
+
+    <!-- 제품 카드 -->
+    <section class="product-grid" aria-label="제품 목록">
+
+      <article class="product-card">
+        <div class="thumb"><img src="images/standard.png" alt="LOKOS RTX 5060 STANDARD" loading="lazy"></div>
+        <div class="product-body">
+          <div class="badges"><span class="badge">Entry</span></div>
+          <h3>STANDARD</h3>
+          <ul class="spec-list">
+            <li><span>Boost Clock</span><b>2,527 MHz</b></li>
+            <li><span>Power</span><b>145 W</b></li>
+            <li><span>Length</span><b>221 mm</b></li>
+            <li><span>Cooling</span><b>트리플 팬</b></li>
+          </ul>
+          <a href="#" class="btn btn-outline">자세히 보기</a>
+        </div>
+      </article>
+
+      <article class="product-card featured">
+        <div class="thumb"><img src="images/vortex.png" alt="LOKOS RTX 5060 VORTEX OC" loading="lazy"></div>
+        <div class="product-body">
+          <div class="badges"><span class="badge">Mid</span><span class="badge accent">Recommended</span></div>
+          <h3>VORTEX OC</h3>
+          <ul class="spec-list">
+            <li><span>Boost Clock</span><b>2,550 MHz</b></li>
+            <li><span>Power</span><b>150 W</b></li>
+            <li><span>Length</span><b>248 mm</b></li>
+            <li><span>Cooling</span><b>트리플 팬</b></li>
+          </ul>
+          <a href="#" class="btn btn-primary">자세히 보기</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="thumb"><img src="images/apex.png" alt="LOKOS RTX 5060 APEX OC" loading="lazy"></div>
+        <div class="product-body">
+          <div class="badges"><span class="badge">Flagship</span></div>
+          <h3>APEX OC</h3>
+          <ul class="spec-list">
+            <li><span>Boost Clock</span><b>2,550 MHz</b></li>
+            <li><span>Power</span><b>155 W</b></li>
+            <li><span>Length</span><b>320 mm</b></li>
+            <li><span>Cooling</span><b>고성능 트리플 팬</b></li>
+          </ul>
+          <a href="#" class="btn btn-outline">자세히 보기</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- 지원 배너 -->
+    <section id="support">
+      <div class="support-banner">
+        <div class="support-text">
+          <div class="icon" aria-hidden="true">🛡</div>
+          <div>
+            <h3>LOKOS는 최고의 사후지원을 약속드립니다</h3>
+            <p>구매 이후에도 믿고 맡길 수 있는 서비스를 제공합니다.</p>
+          </div>
+        </div>
+        <a href="#" class="btn btn-outline">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 LOKOS. All rights reserved.</p>
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#support">Support</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("nav");
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open);
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
